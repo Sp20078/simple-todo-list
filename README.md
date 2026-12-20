@@ -20,3 +20,11 @@ https://sp20078.github.io/simple-todo-list/
 ## Run it
 
 Open `index.html` in a web browser. Or serve the folder with any static file server and open the address.
+
+## Run the tests
+
+The tests use Node's built-in test runner. You need Node.js 18 or newer. Run this command in the project folder:
+
+```
+node --test
+```
