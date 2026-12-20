@@ -2,6 +2,8 @@
 
 A small to-do list web app. It uses only HTML, CSS and JavaScript. It has no build step and no dependencies.
 
+![Screenshot of the to-do list app](docs/screenshot.png)
+
 ## Live demo
 
 https://sp20078.github.io/simple-todo-list/
@@ -28,3 +30,7 @@ The tests use Node's built-in test runner. You need Node.js 18 or newer. Run thi
 ```
 node --test
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
