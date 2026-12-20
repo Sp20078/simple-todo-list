@@ -1,0 +1,16 @@
+# Simple To-Do List
+
+A small to-do list web app. It uses only HTML, CSS and JavaScript. It has no build step and no dependencies.
+
+## Features
+
+- Add a task
+- Mark a task as done or not done
+- Delete a task
+- Clear all done tasks
+- See how many tasks are left
+- Tasks are saved in the browser with `localStorage`
+
+## Run it
+
+Open `index.html` in a web browser. Or serve the folder with any static file server and open the address.
