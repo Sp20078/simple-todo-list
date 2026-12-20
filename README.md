@@ -2,6 +2,10 @@
 
 A small to-do list web app. It uses only HTML, CSS and JavaScript. It has no build step and no dependencies.
 
+## Live demo
+
+https://sp20078.github.io/simple-todo-list/
+
 ## Features
 
 - Add a task
