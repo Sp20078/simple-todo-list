@@ -10,7 +10,9 @@ https://sp20078.github.io/simple-todo-list/
 
 - Add a task
 - Mark a task as done or not done
+- Edit a task
 - Delete a task
+- Filter tasks by All, Open, or Done
 - Clear all done tasks
 - See how many tasks are left
 - Tasks are saved in the browser with `localStorage`

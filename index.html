@@ -19,6 +19,11 @@
       />
       <button type="submit">Add</button>
     </form>
+    <div class="filters" role="group" aria-label="Filter tasks">
+      <button type="button" class="filter active" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="filter" data-filter="open" aria-pressed="false">Open</button>
+      <button type="button" class="filter" data-filter="done" aria-pressed="false">Done</button>
+    </div>
     <ul id="todo-list" aria-live="polite"></ul>
     <p id="empty-message">No tasks yet. Add one above.</p>
     <footer class="footer">
